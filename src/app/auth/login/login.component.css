@@ -1,0 +1,26 @@
+.control-row {
+  align-items: flex-end;
+}
+
+.control {
+  flex: 1;
+}
+
+button {
+  padding: 0.6rem 1.75rem;
+}
+
+.center-text {
+    display: flex;           /* Use flexbox for centering */
+    justify-content: center; /* Horizontally center the text */
+    align-items: center;     /* Vertically center the text */
+    height: 100%;            /* Ensure the parent container has a height */
+    text-align: center;      /* Align text content within the element */
+    width: 90%;
+    max-width: 40rem;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: linear-gradient(180deg, #253c3c, #1d4949);
+    border-radius: 8px;
+    box-shadow: 0 0 16px 1px rgba(0, 0, 0, 0.5);
+}

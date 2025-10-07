@@ -1,0 +1,30 @@
+<p class="center-text">Reactive Forms Driven Form Controls</p>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <h2>Login</h2>
+
+  <div class="control-row">
+    <div class="control no-margin">
+      <label for="email">Email</label>
+      <input id="email" type="email" [formControl]="form.controls.email"/>
+    </div>
+
+    <!-- FormControl and FormControlName is two way to bind form field to reactive form fields -->
+
+    <div class="control no-margin">
+      <label for="password">Password</label>
+      <input id="password" type="password" formControlName="password"/>
+    </div>
+
+    <button class="button">Login</button>
+
+    @if(emailIsValid){
+      <p class="control-error">Email ID is Invalid.</p>
+    }
+
+    @if(passwordIsValid){
+      <p class="control-error">Password is Invalid, must contains atleast 6 char and atleast one '?'.</p>
+    }
+
+  </div>
+</form>
